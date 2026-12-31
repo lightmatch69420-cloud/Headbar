@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "headbar",
+  "version": "1.0.0",
+  "name": "Head Bar",
+  "description": "Client-side locator bar with player heads for nearby players.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.headbar.HeadBar"] },
+  "depends": { "fabricloader": ">=0.19.3", "minecraft": "26.2", "fabric-api": "*" }
+}
